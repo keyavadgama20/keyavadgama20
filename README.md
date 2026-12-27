@@ -21,3 +21,11 @@ There's a lot I want to explore, and this GitHub is where I'll share some of tha
 ## 🛠️ Projects
 
 - **Python Calculator** — A calculator built using Python and Tkinter.
+
+---
+
+## 💻 Technologies
+
+- Python
+- Git and GitHub
+- Tkinter
