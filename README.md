@@ -29,3 +29,11 @@ There's a lot I want to explore, and this GitHub is where I'll share some of tha
 - Python
 - Git and GitHub
 - Tkinter
+
+---
+
+## 📚 Currently Learning
+
+- Strengthening Python programming fundamentals
+- Problem-solving and writing clean code
+- Exploring the foundations of Artificial Intelligence
